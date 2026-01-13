@@ -1,0 +1,162 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="Frequently Asked Questions - Southaven Internal Medicine" 
+  description="Find answers to common questions about insurance, services, telehealth, and more at Southaven Internal Medicine."
+>
+  <Header />
+  
+  <Hero 
+    title="Frequently Asked Questions"
+    subtitle="Find answers to common questions about our practice and services"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768279159/auto-site-builder/magdi-wassef-test5/image_13.jpg"
+  />
+
+  <section class="py-16 lg:py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="space-y-8">
+        <!-- FAQ Item 1 -->
+        <div class="bg-slate-50 rounded-lg p-8">
+          <h3 class="text-xl font-bold text-slate-800 mb-4">What insurances do you accept?</h3>
+          <p class="text-gray-700 mb-4">
+            We take all major insurances except for the following:
+          </p>
+          <ul class="space-y-2 text-gray-700">
+            <li class="flex items-center space-x-2">
+              <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+              <span>CIGA-Connect Network</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+              <span>TN Care</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+              <span>United Healthcare 3 Rivers</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+              <span>United Healthcare Common Plan</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+              <span>United Healthcare Ambetter</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+              <span>United Healthcare Compass</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+              <span>United Healthcare Dual Complete</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="bg-slate-50 rounded-lg p-8">
+          <h3 class="text-xl font-bold text-slate-800 mb-4">If the doctor orders me blood work, where can I get it done?</h3>
+          <p class="text-gray-700">
+            For your convenience, American Esoteric Laboratories (AEL) has a location right inside our office. All blood work your physician orders can be done on site.
+          </p>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="bg-slate-50 rounded-lg p-8">
+          <h3 class="text-xl font-bold text-slate-800 mb-4">What if I'm not able to come in for an office visit but I want to see the doctor?</h3>
+          <p class="text-gray-700">
+            Don't worry! We are now offering telehealth options for our patients. This option allows the doctor to Face Time or call patients securely for their office visit. Of course some appointments still require an in person visit. If you are interested, call and ask about our telehealth appointments.
+          </p>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="bg-slate-50 rounded-lg p-8">
+          <h3 class="text-xl font-bold text-slate-800 mb-4">Which credit cards do you accept?</h3>
+          <p class="text-gray-700">
+            We accept all major credit cards.
+          </p>
+        </div>
+
+        <!-- FAQ Item 5 -->
+        <div class="bg-slate-50 rounded-lg p-8">
+          <h3 class="text-xl font-bold text-slate-800 mb-4">Do you offer same-day appointments?</h3>
+          <p class="text-gray-700">
+            Yes! We reserve 15 open access appointments daily for same-day visits when you need immediate care. Call us early in the day for the best availability.
+          </p>
+        </div>
+
+        <!-- FAQ Item 6 -->
+        <div class="bg-slate-50 rounded-lg p-8">
+          <h3 class="text-xl font-bold text-slate-800 mb-4">How do I access my test results?</h3>
+          <p class="text-gray-700 mb-4">
+            You can access your test results through our secure patient portal or the Healow mobile app. If you're not already registered, we can send you an invite during your next visit or you can call our office to request one.
+          </p>
+          <a href="/patient-portal" class="inline-block text-accent-teal hover:text-teal-600 font-medium">
+            Learn more about our Patient Portal →
+          </a>
+        </div>
+
+        <!-- FAQ Item 7 -->
+        <div class="bg-slate-50 rounded-lg p-8">
+          <h3 class="text-xl font-bold text-slate-800 mb-4">What should I bring to my first appointment?</h3>
+          <div class="text-gray-700">
+            <p class="mb-4">Please bring the following items to your first appointment:</p>
+            <ul class="space-y-2">
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Valid photo ID</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Insurance cards</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>List of current medications</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Previous medical records (if available)</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Any questions or concerns you'd like to discuss</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact CTA -->
+      <div class="mt-16 bg-accent-teal rounded-lg p-8 text-center text-white">
+        <h3 class="text-2xl font-bold mb-4">Have More Questions?</h3>
+        <p class="mb-6 text-teal-100">
+          Our friendly staff is here to help answer any questions you may have about our practice or services.
+        </p>
+        <a 
+          href="tel:6623491999" 
+          class="inline-block bg-white text-accent-teal px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors"
+        >
+          Call (662) 349-1999
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>

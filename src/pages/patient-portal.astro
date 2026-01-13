@@ -1,0 +1,115 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="Patient Portal - Southaven Internal Medicine" 
+  description="Access your patient portal to view test results, request refills, and communicate with your healthcare team at Southaven Internal Medicine."
+>
+  <Header />
+  
+  <Hero 
+    title="Patient Portal"
+    subtitle="Connect with your physician in a convenient and secure environment"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768279156/auto-site-builder/magdi-wassef-test5/image_6.jpg"
+    ctaText="Access Portal"
+    ctaLink="#portal-access"
+  />
+
+  <section id="portal-access" class="py-16 lg:py-24 bg-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center mb-12">
+        <a 
+          href="#" 
+          class="inline-block bg-accent-teal hover:bg-teal-600 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors mb-8"
+        >
+          Click Here to Access the Portal
+        </a>
+        <div class="max-w-md mx-auto">
+          <img 
+            src="https://res.cloudinary.com/dil14r8je/image/upload/v1768279156/auto-site-builder/magdi-wassef-test5/image_7.jpg" 
+            alt="Patient Portal Login" 
+            class="w-full h-auto rounded-lg shadow-lg"
+          />
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div class="space-y-8">
+          <div>
+            <h3 class="text-2xl font-bold text-slate-800 mb-4">What is the patient portal?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              This forum allows you to connect with your physician in a convenient and secure environment. Upon enrolling in the portal, patients can access test results, request refills, and view health records online.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="text-2xl font-bold text-slate-800 mb-4">How do I register for the portal?</h3>
+            <p class="text-gray-700 leading-relaxed">
+              To register for the portal, either give us a call and ask for us to send you an invite to your email, or you will be sent one automatically at your next office visit. Your invite will come to your email and have instructions to set up your account.
+            </p>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-2xl font-bold text-slate-800 mb-4">What is Healow?</h3>
+          <p class="text-gray-700 leading-relaxed mb-6">
+            Healow is our mobile app that offers you all kinds of features through your portal account. Download the app and use our unique practice code to register your account. View your records, request refills, check in for appointments, and contact us all through the app. Your Healow login info is the same as your portal login info.
+          </p>
+
+          <div class="bg-slate-50 p-6 rounded-lg">
+            <h4 class="font-semibold text-slate-800 mb-3">Portal Features:</h4>
+            <ul class="space-y-2 text-gray-700">
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Access test results</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Request prescription refills</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>View health records online</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Check in for appointments</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Communicate with healthcare team</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-16 text-center bg-accent-teal rounded-lg p-8 text-white">
+        <h3 class="text-2xl font-bold mb-4">Questions?</h3>
+        <p class="mb-6">Give us a call at (662) 349-1999 or ask the medical assistant on your next visit!</p>
+        <a 
+          href="tel:6623491999" 
+          class="inline-block bg-white text-accent-teal px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors"
+        >
+          Call Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>

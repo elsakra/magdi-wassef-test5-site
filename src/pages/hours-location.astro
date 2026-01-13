@@ -1,0 +1,155 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout 
+  title="Hours & Location - Southaven Internal Medicine" 
+  description="Find our office hours, location, and directions to Southaven Internal Medicine at 7680 Airways Blvd, Southaven, MS 38671."
+>
+  <Header />
+  
+  <Hero 
+    title="Hours & Location"
+    subtitle="Visit us at our convenient Southaven location"
+    backgroundImage="https://res.cloudinary.com/dil14r8je/image/upload/v1768279155/auto-site-builder/magdi-wassef-test5/image_1.jpg"
+  />
+
+  <section class="py-16 lg:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <!-- Hours -->
+        <div>
+          <h2 class="text-3xl font-bold text-slate-800 mb-8">Office Hours</h2>
+          
+          <div class="bg-slate-50 rounded-lg p-8 mb-8">
+            <h3 class="text-xl font-semibold text-slate-800 mb-6">Regular Clinic Hours</h3>
+            <div class="space-y-4">
+              <div class="flex justify-between items-center py-2 border-b border-gray-200">
+                <span class="font-medium text-gray-700">Monday & Wednesday</span>
+                <span class="text-accent-teal font-semibold">7:00 AM - 5:00 PM</span>
+              </div>
+              <div class="flex justify-between items-center py-2 border-b border-gray-200">
+                <span class="font-medium text-gray-700">Tuesday & Thursday</span>
+                <span class="text-accent-teal font-semibold">8:00 AM - 5:00 PM</span>
+              </div>
+              <div class="flex justify-between items-center py-2">
+                <span class="font-medium text-gray-700">Friday</span>
+                <span class="text-accent-teal font-semibold">7:00 AM - 11:00 AM</span>
+              </div>
+            </div>
+            
+            <div class="mt-6 p-4 bg-yellow-100 border border-yellow-300 rounded-lg">
+              <p class="text-yellow-800 font-medium">Please Note: We have 15 appointments open access for same day appointments</p>
+            </div>
+          </div>
+
+          <div class="bg-red-50 rounded-lg p-8">
+            <h3 class="text-xl font-semibold text-red-800 mb-6">Holiday Hours</h3>
+            <p class="text-red-700 mb-4 font-medium">Closed on:</p>
+            <ul class="space-y-2 text-red-700">
+              <li class="flex items-center space-x-2">
+                <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+                <span>Memorial Day</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+                <span>July 4th</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+                <span>Labor Day</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+                <span>Thanksgiving Day</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+                <span>Christmas Day</span>
+              </li>
+              <li class="flex items-center space-x-2">
+                <span class="w-2 h-2 bg-red-400 rounded-full"></span>
+                <span>New Year's Day</span>
+              </li>
+            </ul>
+            <p class="mt-4 text-red-700 font-medium">We are open all other holidays</p>
+          </div>
+        </div>
+
+        <!-- Location -->
+        <div>
+          <h2 class="text-3xl font-bold text-slate-800 mb-8">Location & Directions</h2>
+          
+          <div class="bg-slate-50 rounded-lg p-8 mb-8">
+            <h3 class="text-xl font-semibold text-slate-800 mb-4">Our Address</h3>
+            <div class="flex items-start space-x-3">
+              <img src="https://res.cloudinary.com/dil14r8je/image/upload/v1768279155/auto-site-builder/magdi-wassef-test5/image_4.png" alt="Location" class="w-6 h-6 mt-1" />
+              <div>
+                <p class="text-gray-700 font-medium">7680 Airways Blvd</p>
+                <p class="text-gray-700">Southaven, MS 38671</p>
+              </div>
+            </div>
+            
+            <div class="mt-6 space-y-4">
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-accent-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path>
+                </svg>
+                <a href="tel:6623491999" class="text-accent-teal hover:text-teal-600 font-semibold">(662) 349-1999</a>
+              </div>
+              
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                  <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+                </svg>
+                <span class="text-gray-700">Fax: (662) 349-9734</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="mb-8">
+            <img 
+              src="https://res.cloudinary.com/dil14r8je/image/upload/v1768279156/auto-site-builder/magdi-wassef-test5/image_8.jpg" 
+              alt="Map to Southaven Internal Medicine" 
+              class="w-full h-auto rounded-lg shadow-lg"
+            />
+          </div>
+
+          <!-- Directions -->
+          <div class="bg-accent-teal rounded-lg p-8 text-white">
+            <h3 class="text-xl font-semibold mb-4">Directions</h3>
+            <div class="space-y-4">
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Turn in here</span>
+              </div>
+              <div class="flex items-center space-x-3">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+                </svg>
+                <span>Our office is below the children's clinic</span>
+              </div>
+            </div>
+            
+            <div class="mt-6">
+              <img 
+                src="https://res.cloudinary.com/dil14r8je/image/upload/v1768279156/auto-site-builder/magdi-wassef-test5/image_9.jpg" 
+                alt="Office building entrance" 
+                class="w-full h-auto rounded-lg"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</Layout>
